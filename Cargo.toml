@@ -1,0 +1,42 @@
+[package]
+name = "martianbook"
+version = "0.1.0"
+edition = "2021"
+
+description = "Transform ordinary Rust codebases into explainable execution artifacts."
+license = "MIT"
+readme = "README.md"
+
+authors = ["Andrew Garcia"]
+
+homepage = "https://github.com/martianbook/martianbook-rust"
+repository = "https://github.com/martianbook/martianbook-rust"
+
+keywords = [
+    "notebook",
+    "instrumentation",
+    "observability",
+    "execution",
+    "documentation"
+]
+
+categories = [
+    "development-tools",
+    "development-tools::profiling"
+]
+
+exclude = [
+    ".martian/*",
+    "target/*"
+]
+
+[lib]
+name = "martianbook"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { version="1", features=["derive"] }
+serde_json = "1"
+uuid = { version="1", features=["v4"] }
+chrono = "0.4"
+once_cell = "1"
