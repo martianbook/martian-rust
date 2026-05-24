@@ -7,11 +7,6 @@
   <strong>Transform ordinary codebases into explainable execution artifacts.</strong>
 </p>
 
-<p align="center">
-<img width="980" alt="Screenshot from 2026-05-17 09-33-11" src="https://github.com/user-attachments/assets/1301ecb9-4e24-4556-b759-11d2b97c610a" />
-</p>
-
-
 # MartianBook for Rust
 
 Experimental Rust adapter for **MartianBook**.
@@ -21,6 +16,11 @@ MartianBook transforms ordinary codebases into explainable execution artifacts. 
 Write Rust.  
 Martian observes.  
 No notebooks required.
+
+<p align="center">
+<img width="980" alt="Screenshot from 2026-05-24 16-02-49" src="https://github.com/user-attachments/assets/aa5ed451-c7e9-48a4-a96b-40ba6ba4e381" />
+</p>
+
 
 ## Status
 
